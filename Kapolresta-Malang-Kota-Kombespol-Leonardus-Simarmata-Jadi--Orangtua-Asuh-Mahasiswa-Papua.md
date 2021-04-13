@@ -35,5 +35,8 @@ https://www.kompasiana.com/bacasaja2670/60735b3a8ede4846494fa793/kombespol-leona
 https://www.kompasiana.com/bacasaja2670/60735b3a8ede4846494fa793/kombespol-leonardus-simarmata-ukir-prestasi-untuk-polresta-malang-kota
 https://www.kompasiana.com/bacasaja2670/60735b3a8ede4846494fa793/kombespol-leonardus-simarmata-ukir-prestasi-untuk-polresta-malang-kota
 https://www.kompasiana.com/bacasaja2670/60735b3a8ede4846494fa793/kombespol-leonardus-simarmata-ukir-prestasi-untuk-polresta-malang-kota
-
+https://independent.academia.edu/KombespolLeonardusSimarmata
+https://independent.academia.edu/KombespolLeonardusSimarmata
+https://independent.academia.edu/KombespolLeonardusSimarmata
+https://independent.academia.edu/KombespolLeonardusSimarmata
 

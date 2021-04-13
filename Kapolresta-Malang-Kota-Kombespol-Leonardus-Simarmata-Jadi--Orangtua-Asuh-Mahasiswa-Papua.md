@@ -10,6 +10,16 @@ Kapolresta Malang kota ini juga menharapkan, dengan adanya orangtua asuh, di dal
 
 "Ke depan untuk kegiatan oleh Pemkot  maupun oleh DPRD Kota Malang, kita bersatu bersama adik-adik mahasiswa ini, dan inilah salah satu bentuk nyata yang kita lakukan kepada adik-adik Papua," ujarnya.
 
+"Selamat dan sukses, kita semua satu bangsa dengan adik-adik, dan kalau ada apapun kita siap membantu, segera sampaikan kepada kita, terimakasih selamat hari minggu Tuhan Yesus memberkati," tambahnya Kombes Pol Leonardus Simarmata.
+
+Hal senada juga disampaikan oleh walikota Malang, dalam sambutannya juga berpesan untuk bersama-sama menjaga kebhinekaan, dan tak lupa memberi menitip pesan kepada Lurah dan camat untuk membantu adik-adik Papua.
+
+"Indonesia diciptakan macam-macam, agama, budaya, suku, adat istiadat. Kita adalah saudara, Kota Malang adalah rumah besar kita semua, bagaimana bangsa Indonesia makmur. Saya titip kepada Pak Lurah dan Pak Camat untuk keamanan adik adik kita, jika ada apa apa bisa disampaikan kepada Pak lurah dan Pak Camat," tandasnya.
+
+Sementara, dari pengurus asrama Wondama mengatakan, terimakasih kepada Forkopimda Kota Malang atas terselenggaranya kegiatan ini, dan diharapkan kegiatan seperti ini tidak berakhir sampai di sini.
+
+"Kami mengucapkan banyak terima kasih kepada Forkopimda Kota Malang. Jangan sampai kegiatan ini berakhir hanya sampai di sini, dan bisa berkelanjutan," jelasnya.
+
 https://halodunia.net/kombes-pol-leonardus-simarmata-resmi-launching-orang-tua-asuh-mahasiswa-papua/
 https://halodunia.net/kombes-pol-leonardus-simarmata-resmi-launching-orang-tua-asuh-mahasiswa-papua/
 https://halodunia.net/kombes-pol-leonardus-simarmata-resmi-launching-orang-tua-asuh-mahasiswa-papua/
@@ -25,4 +35,5 @@ https://www.kompasiana.com/bacasaja2670/60735b3a8ede4846494fa793/kombespol-leona
 https://www.kompasiana.com/bacasaja2670/60735b3a8ede4846494fa793/kombespol-leonardus-simarmata-ukir-prestasi-untuk-polresta-malang-kota
 https://www.kompasiana.com/bacasaja2670/60735b3a8ede4846494fa793/kombespol-leonardus-simarmata-ukir-prestasi-untuk-polresta-malang-kota
 https://www.kompasiana.com/bacasaja2670/60735b3a8ede4846494fa793/kombespol-leonardus-simarmata-ukir-prestasi-untuk-polresta-malang-kota
+
 
